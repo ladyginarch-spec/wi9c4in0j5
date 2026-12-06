@@ -1,6 +1,6 @@
 {
-  "name": "Справочник курса: планирование беременности",
-  "short_name": "Справочник",
+  "name": "Prenatal Guide",
+  "short_name": "Prenatal Guide",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
