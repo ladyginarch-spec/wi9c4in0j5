@@ -1,5 +1,5 @@
-const CACHE='prenatal-guide-v5';
-const FILES=['./','index.html','pg.webmanifest','pg-icon-192.png','pg-icon-512.png','pg-apple-touch-icon.png'];
+const CACHE='prenatal-guide-v6';
+const FILES=['./','index.html','pg2.webmanifest','pg2-icon-192.png','pg2-icon-512.png','pg2-apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 // Сначала сеть в обход HTTP-кэша (чтобы получать обновления), кэш — когда сети нет
